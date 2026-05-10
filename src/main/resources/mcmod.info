@@ -1,0 +1,18 @@
+[
+  {
+    "modid": "${modid}",
+    "name": "Packet Viewer",
+    "description": "This mod allows to inspect incoming and outgoing packets all inside your Minecraft client!",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": [
+      "dasanti514"
+    ],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]

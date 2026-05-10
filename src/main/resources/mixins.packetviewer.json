@@ -1,0 +1,14 @@
+{
+  "package": "dev.santi514.packetviewer.mixin",
+  "refmap": "mixins.${modid}.refmap.json",
+  "minVersion": "0.7",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [
+    "common.MixinNetworkManager"
+  ],
+  "client": [
+    "client.AccessorGuiScreen",
+    "client.MixinGuiOptions",
+    "client.MixinLanguageManager"
+  ]
+}
